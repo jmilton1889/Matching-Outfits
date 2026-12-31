@@ -1,11 +1,11 @@
 # Matching Outfits
 
-A story-mode mod for GTA VI on PC. Change into a saved outfit, and if Jason or Lucia is with you, they change into **their** saved
+Change into a saved outfit, and if Jason or Lucia is with you, they change into **their** saved
 outfit of the same name. It works both ways, from a wardrobe or a car's trunk.
 
 ## You need
 
-- GTA VI build **1.0.2.1** on a PC runner, offline story mode. Tested on Tequila. Other runners are untested
+- Tested on Tequila. Other runners are untested
 - **VISE** (tested with 1.2.0) or **ViceHook** (0.27 or newer advised, not tested in game)
 - Optional: **Kerosene** 0.10 or newer, for the in-game menu page
 

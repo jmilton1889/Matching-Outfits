@@ -1,0 +1,2 @@
+Kerosene's addon interface (Addon API 1.3): kerosene_addon.h, unchanged.
+From tag v0.14.1-alpha (commit 94fc572) of the Kerosene project.
